@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+sort_manifest.json
+.DS_Store
