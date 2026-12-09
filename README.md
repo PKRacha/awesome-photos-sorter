@@ -1,4 +1,4 @@
-# photo-event-sorter
+# awesome-photos-sorter
 
 Sort messy photo folders into `YYYY-MM_<event_name>` directories using EXIF/GPS metadata clustering and a local [Ollama](https://ollama.com/) vision model — with both a CLI (`sort_photos.py`) and a built-in `tkinter`/`ttk` desktop UI (`ui.py`).
 
